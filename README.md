@@ -18,6 +18,9 @@ Doctor Appointment website quite useful website. In this project it consists of 
 
 ## 🚦 Running the Project
 
+for admin url :[Admin](https://d26rxj44lrp4tz.cloudfront.net/)
+for admin url :[USER](https://d15ylcrkq75p0g.cloudfront.net/)
+
 To run the project in your local environment, follow these steps: ⬇️
 
 ## 1️⃣ You need: 
